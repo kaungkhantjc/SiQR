@@ -97,32 +97,34 @@ export const ResultCard = ({ qrData, licensePlate, vehicleName, qrStyle }: Resul
 
   return (
     <div className="space-y-4 animate-in fade-in duration-300">
-      <div ref={resultCardRef} className="p-5 border-2 rounded-lg border-dashed bg-white">
-        <Card className="border-border/50 shadow-none overflow-hidden p-5 bg-white">
-          <div className="bg-white flex flex-col items-center justify-center">
-            <h2 className="text-md font-bold tracking-wider text-black whitespace-nowrap uppercase">
-              {plate}
-            </h2>
+      <div className="p-1 border-2 rounded-lg border-dashed bg-white">
+        <div ref={resultCardRef} className="p-4">
+          <Card className="border-border/50 shadow-none overflow-hidden p-5 bg-white">
+            <div className="bg-white flex flex-col items-center justify-center">
+              <h2 className="text-md font-bold tracking-wider text-black whitespace-nowrap uppercase">
+                {plate}
+              </h2>
 
-            <div
-              ref={qrRef}
-              className="mt-3 w-full max-w-75 aspect-square flex items-center justify-center [&>canvas]:max-w-full [&>canvas]:h-auto [&>svg]:max-w-full [&>svg]:h-auto"
-            />
+              <div
+                ref={qrRef}
+                className="mt-3 w-full max-w-75 aspect-square flex items-center justify-center [&>canvas]:max-w-full [&>canvas]:h-auto [&>svg]:max-w-full [&>svg]:h-auto"
+              />
 
-            <p className="mt-5 text-md font-bold text-black whitespace-nowrap uppercase">
-              {vehicle}
-            </p>
-
-            <div className="mt-1 flex flex-col items-center text-sm/relaxed select-none">
-              <p className="text-red-600 text-center whitespace-nowrap">
-                ဤ QR code သည် ယဥ်ပိုင်မှုနှင့် သက်ဆိုင်မှုမရှိပါ။
+              <p className="mt-5 text-md font-bold text-black whitespace-nowrap uppercase">
+                {vehicle}
               </p>
-              <p className="text-red-600 text-center whitespace-nowrap">
-                ဆီဖြည့်ရန်အတွက်သာ အသုံးပြုရန်။
-              </p>
+
+              <div className="mt-1 flex flex-col items-center text-sm/relaxed select-none">
+                <p className="text-red-600 text-center whitespace-nowrap">
+                  ဤ QR code သည် ယဥ်ပိုင်မှုနှင့် သက်ဆိုင်မှုမရှိပါ။
+                </p>
+                <p className="text-red-600 text-center whitespace-nowrap">
+                  ဆီဖြည့်ရန်အတွက်သာ အသုံးပြုရန်။
+                </p>
+              </div>
             </div>
-          </div>
-        </Card>
+          </Card>
+        </div>
       </div>
 
       <Button
